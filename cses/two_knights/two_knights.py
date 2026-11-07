@@ -1,5 +1,4 @@
 import sys
-import math
 k = int(sys.stdin.readline())
 
 def two_knights(n):
@@ -9,4 +8,3 @@ def two_knights(n):
         print(all_possible - attacking)
 
 two_knights(k)
-
