@@ -9,5 +9,5 @@ for _ in range(a):
     s = 0
     for i in data[n + 1: number_cases + n + 1]:
         s += i
-    print(s)
+    sys.stdout.write(s)
     n = number_cases + n + 1

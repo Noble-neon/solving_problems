@@ -29,3 +29,5 @@ for _ in range(a):
         s += i
     print(s)
     n = number_cases + n + 1
+
+b = list(map(int, sys.buffer.read().split()))
